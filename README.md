@@ -9,3 +9,22 @@
 
 ### Création du bucket
 <img width="1456" height="142" alt="image" src="https://github.com/user-attachments/assets/5d8770e1-27cf-496c-be1a-d6cd7074e5ba" />
+
+## TP Workflow CI/CD GitHub
+
+Une GitHub Action exécute le script de création de bucket, sans clé, grâce au Workload Identity Federation.
+
+### Provider GitHub limité à ce dépôt
+<img width="1430" height="312" alt="image" src="https://github.com/user-attachments/assets/623b17b9-6fbc-463f-9bf1-dba805139ff9" />
+
+### Droit du dépôt sur le compte de service
+
+TON_IMAGE_2
+
+### Exécution de la GitHub Action
+
+TON_IMAGE_3
+
+
+
+
